@@ -1,4 +1,4 @@
-ARG TALOSCTL_VERSION=v1.14.4
+ARG TALOSCTL_VERSION=v1.15.0
 FROM ghcr.io/siderolabs/talosctl:${TALOSCTL_VERSION} AS talosctl
 FROM alpine:latest
 ENV CONTAINER_RUNTIME_ENDPOINT=unix:///host/run/containerd/containerd.sock
