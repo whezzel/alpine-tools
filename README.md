@@ -67,6 +67,14 @@ docker buildx create --use
 
 Pushes a multi-arch manifest to GHCR.
 
+### Publishing with GitHub Actions
+
+Pushes to `main` build the same multi-arch image (`linux/amd64`, `linux/arm64`) and publish it to `ghcr.io/<owner>/<repo>`. The workflow tags `latest` and `sha-<short>`. It logs in with the built-in `GITHUB_TOKEN`, so no personal access token is required.
+
+You can also run **Publish image** by hand from the Actions tab.
+
+The first publish creates the package. Open the package settings and set it to public if you want pulls without authentication.
+
 ### Running the Container
 
 ```bash
